@@ -1,0 +1,29 @@
+Scripts存放于：
+C:\Program Files\SIMULIA\Abaqus\6.13-4\tools\SMApy\python2.6
+
+site-packages存放于
+C:\Program Files\SIMULIA\Abaqus\6.13-4\tools\SMApy\python2.6\Lib
+
+C:\SIMULIA\CAE\2017\win_b64\tools\SMApy\python2.7
+C:\SIMULIA\CAE\2017\win_b64\tools\SMApy\python2.7\Lib
+
+关联
+C:\SIMULIA\CAE\2017\win_b64\resources\install\cae\launcher.bat
+
+@call "C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\vcvarsall.bat" X64
+@call "C:\Program Files (x86)\Intel\Composer XE 2013 SP1\bin\ipsxe-comp-vars.bat" intel64 vs2012
+@echo off
+"C:\SIMULIA\CAE\2017\win_b64\code\bin\ABQLauncher.exe" %*
+
+
+zq
+D:\Software\Abaqus2017\SIMULIA2017\CAE\2017\win_b64\tools\SMApy\python2.7
+D:\Software\Abaqus2017\SIMULIA2017\CAE\2017\win_b64\tools\SMApy\python2.7\Lib
+
+关联
+D:\Software\Abaqus2017\SIMULIA2017\CAE\2017\win_b64\resources\install\cae\launcher.bat
+
+@call "D:\Software\Microsoft Visual Studio 11.0\VC\vcvarsall.bat" X64
+@call "D:\Software\Intel.Visual.Fortran.XE2013-SP1\Composer XE 2013 SP1\bin\ipsxe-comp-vars.bat" intel64 vs2012
+@echo off
+"D:\Software\Abaqus2017\SIMULIA2017\CAE\2017\win_b64\code\bin\ABQLauncher.exe" %*

@@ -1,0 +1,10 @@
+前提：
+按照提示给ABAQUS安装“Abaqus-Python-Excel库函数”内的文件。
+使abaqus能读取.excel
+步骤：
+1、在MATLAB中运行“generate_synthetic_microstructures.m”获得模型几何数据，并将结果“circle”中的数据粘贴到“RandomFiber-vor3_Data.xls”（不一定非要这个表格，
+可以自己建一个表格。注意新建的表格后缀一定要是xls。然后再将py程序中对应表格地址改成新建表格的地址）。
+2、在ABAQUS中运行“RandomFiber-vor3.py”。
+
+
+
